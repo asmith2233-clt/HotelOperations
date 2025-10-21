@@ -7,13 +7,11 @@ public class Room {
     private boolean isOccupied;
     private boolean isDirty;
 
-
-    public boolean isDirty() {
-        return isDirty;
-    }
-
-    public boolean isOccupied() {
-        return isOccupied;
+    public Room(int numberOfBeds){
+        this.numberOfBeds = numberOfBeds;
+        this.price = 120.00;
+        this.isOccupied = false;
+        this.isDirty = false;
     }
 
     public int getNumberOfBeds() {
@@ -24,32 +22,39 @@ public class Room {
         return price;
     }
 
-    public Room(int numberOfBeds) {
-        this.numberOfBeds = numberOfBeds;
-        this.price = price;
-        this.isOccupied = isOccupied;
-        this.isDirty = isDirty;
-
+    public boolean isOccupied() {
+        return isOccupied;
     }
 
-    public boolean IsAvailable() {
-        if (isOccupied || isDirty) {
-            return false;
-        }
-        else{
-           return true;
+    public boolean isDirty() {
+        return isDirty;
+    }
 
-        }
-        return !(isOccupied || isDirty);
+    public boolean isAvailable(){
+//        if( isOccupied || isDirty){
+//            return false;
+//        }
+//        else{
+//            return true;
+//        }
+        // return !(isOccupied || isDirty);
+        return (!isOccupied && !isDirty);
+
     }
 
     @Override
     public String toString() {
         return "Room{" +
-                "isDirty=" + isDirty +
-                ", numberOfBeds=" + numberOfBeds +
+                "numberOfBeds=" + numberOfBeds +
                 ", price=" + price +
                 ", isOccupied=" + isOccupied +
-                '}';
+                ", isDirty=" + isDirty +
+                ", isAvailable=" + isAvailable() +
+                "}";
     }
+
+
 }
+
+
+

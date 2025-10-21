@@ -3,15 +3,15 @@ package com.pluralsight;
 import java.util.ArrayList;
 
 public class Main {
-    public static void main(String[] args){
+    public static void main(String[] args) {
         System.out.println("Hello world!");
 
         ArrayList<Room> rooms = new ArrayList<>();
 
         Room r101 = new Room(1);
         Room r102 = new Room(2);
-        Room r103 = new Room(3);
-        Room r104 = new Room(4);
+        Room r103 = new Room(2);
+        Room r104 = new Room(2);
 
         rooms.add(r101);
         rooms.add(r102);
@@ -20,10 +20,47 @@ public class Main {
 
         for(Room r : rooms){
             System.out.println(r);
+
         }
 
 
-    }
+        ArrayList<Reservation> reservations = new ArrayList<>();
 
+        Reservation res1 = new Reservation("king", 2, false);
+        Reservation res2 = new Reservation("double", 1, false);
+        Reservation res3 = new Reservation("king", 1, false);
+        Reservation res4 = new Reservation("king", 1, true);
+
+        reservations.add(res1);
+        reservations.add(res2);
+        reservations.add(res3);
+        reservations.add(res4);
+
+
+        for(Reservation r : reservations){
+            System.out.println(r);
+        }
+
+        //---------------------
+
+        ArrayList<Employee> employees = new ArrayList<>();
+
+        Employee emp1 = new Employee(1, "Ayanna", "IT", 10, 35);
+        Employee emp2 = new Employee(1, "Sabrina", "Exec", 10, 45);
+        Employee emp3 = new Employee(1, "Ayah", "HR", 10, 40);
+        Employee emp4 = new Employee(1, "Xavier", "HR", 20, 41);
+        Employee emp5 = new Employee(1, "Mohammad", "IT", 10, 35);
+
+        employees.add(emp1);
+        employees.add(emp2);
+        employees.add(emp3);
+        employees.add(emp4);
+        employees.add(emp5);
+
+        for(Employee e : employees){
+            System.out.println(e);
+        }
+
+    }
 
 }
