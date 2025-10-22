@@ -57,9 +57,42 @@ public class Main {
         employees.add(emp4);
         employees.add(emp5);
 
-        for(Employee e : employees){
+        for(Employee e : employees) {
             System.out.println(e);
+            emp1.punchIn(8);
+            emp1.punchOut(12);
+
+            emp1.punchIn(13);
+            emp1.punchOut(17);
+
+            emp1.punchTimeCard(8, 12);
+            emp1.punchTimeCard(13, 17);
+
+            emp1.logHours(40);
+
+            emp2.punchIn(8);
+            emp2.punchOut();
+
+            System.out.println("after");
+
         }
+        System.out.println("Hotels:");
+        Hotel h1 = new Hotel("Days Inn", 6, 20);
+        Hotel h2 = new Hotel("Holiday Inn", 10, 40);
+
+        System.out.println(h1);
+        System.out.println(h2);
+
+        System.out.println("Book a room:");
+        System.out.println("Book 3 suites");
+        System.out.println(h1.bookRoom(3, true));
+
+        System.out.println(h1);
+
+        System.out.println("Book 4 more");
+        System.out.println( h1.bookRoom(4, false));
+
+        System.out.println(h1);
 
     }
 

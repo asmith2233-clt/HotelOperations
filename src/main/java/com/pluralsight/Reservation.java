@@ -77,4 +77,5 @@ public class Reservation {
                 ", getReservationTotal()=" + getReservationTotal() +
                 '}';
     }
+
 }
